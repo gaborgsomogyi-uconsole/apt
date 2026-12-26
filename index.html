@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>uConsole apt repository</title>
+</head>
+<body>
+<h1>uConsole apt repository</h1>
+<p>Kernel and support packages for the ClockworkPi uConsole CM4 on Kali Linux, built by <a href="https://github.com/gaborgsomogyi-uconsole/kali">https://github.com/gaborgsomogyi-uconsole/kali</a>.</p>
+<h2>Using it on a uConsole</h2>
+<pre>curl -fLO https://gaborgsomogyi-uconsole.github.io/apt/gaborgsomogyi-uconsole-archive-keyring.deb
+sudo apt install ./gaborgsomogyi-uconsole-archive-keyring.deb
+sudo apt update
+sudo apt install linux-headers-uconsole-rpi-v8 linux-image-uconsole-rpi-v8 pinctrl brcmfmac-nexmon-dkms uconsole-audio uconsole-check uconsole-defaults uconsole-encrypt</pre>
+<p>The first package installs the key that signs this repository and the
+repository's apt source entry. Key fingerprint: <code>5F9C CE50 F71E DDF1 C63C 68D6 3807 B3A1 1823 5D31</code></p>
+<h2>Candidates</h2>
+<p>Packages that are built and not released yet are in a list of their
+own, <code>kali-proposed</code>. apt installs a package from it
+only when it is asked to, and a candidate is released as the file that is
+published there.</p>
+<pre>sudo apt install gaborgsomogyi-uconsole-proposed
+sudo apt update
+sudo apt install -t kali-proposed &lt;package&gt;...</pre>
+<p>Name every package to try in one command with
+<code>-t kali-proposed</code>, so that apt takes what they need
+from the same list. <code>sudo apt purge gaborgsomogyi-uconsole-proposed</code> switches
+the list off again.</p>
+</body>
+</html>

@@ -1,0 +1,25 @@
+Architectures: arm64
+Codename: kali-proposed
+Components: main
+Date: Sat, 26 Dec 2026 17:21:07 +0000
+Description: Candidates for the uConsole repository: not released, installed only when asked for
+Label: uConsole
+NotAutomatic: yes
+Origin: gaborgsomogyi-uconsole
+Suite: kali-proposed
+MD5Sum:
+ d24f8580f766141d50bd77c8e65d2b2a             3172 main/binary-arm64/Packages
+ 6415577a6d2f9f162d8ce4411a5b5393             1625 main/binary-arm64/Packages.gz
+ db36ecd0d3f3b57f8d182bad4b677bf8             1712 main/binary-arm64/Packages.xz
+SHA1:
+ e2df0e5009edb5c6ae0c8fe14a15e650382b3071             3172 main/binary-arm64/Packages
+ f4a2d8377dc543ed9fdf3300916bd4784905a045             1625 main/binary-arm64/Packages.gz
+ c30900a85f0a6785648bd579fe8d657fee566507             1712 main/binary-arm64/Packages.xz
+SHA256:
+ 37079719ed7b90b00e33288a69a60f86381b2f63477bbc54fe8e592bf6116101             3172 main/binary-arm64/Packages
+ d67a1ea72713fc54db2c87c4a75bb2bfb023e511bed41da3fa61a2f49020f7b3             1625 main/binary-arm64/Packages.gz
+ d4eb6cdd581f832a31d26df44c39d1904bdaba4381f675b59b86faab4fee56da             1712 main/binary-arm64/Packages.xz
+SHA512:
+ 7e7c05a46b2e5b48dc7e6939bf8f9d7ce8945869716e134430ff6350b0382a84bde34b9e6a2aee35da18246e192486c03443ec37b891f6df0dc3e8274098cfb4             3172 main/binary-arm64/Packages
+ 03f5f4fd082e5a9ade3b335eb4e325ad7abf2e81010548c524e8154b4008deb06dffa81855eb4f01fe1609fe024c6218b788ae263f79e54e6ed71661f5c80660             1625 main/binary-arm64/Packages.gz
+ aea9fadb80044c44edb18c3f395ae2e4c392623cf87c997194e197dd7f49dab2405c3a345efffd393075e936fe2ef0988980e315aea815fad1fd4ae717d02b1b             1712 main/binary-arm64/Packages.xz

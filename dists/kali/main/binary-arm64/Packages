@@ -1,0 +1,302 @@
+Package: brcmfmac-nexmon-dkms
+Architecture: all
+Version: 6.12.5+uconsole1
+Priority: optional
+Section: contrib/kernel
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Installed-Size: 1088
+Depends: dkms (>= 2.1.0.0)
+Recommends: firmware-nexmon
+Filename: pool/main/brcmfmac-nexmon-dkms_6.12.5+uconsole1_all.deb
+Size: 208940
+MD5sum: 81faa609c201f8c445c18f635a5e5c4c
+SHA1: 1d20dc33a355194eb4d1967f9278de88404abe9c
+SHA256: 39fafdd71d5d3fcbccdd65203c74aa42c56b403e6da61e42797b18edd3d34921
+SHA512: 01d2fd24c8d42ba21484dd28f06e79b9255a19b4077250f879d4468b898243afca3f6f570b1c7580953df37ea72afc4244865e10c27278c0e957ccc1cfdffd11
+Homepage: https://github.com/seemoo-lab/nexmon
+Description: Broadcom FMAC driver in DKMS format
+ This package provides the source code for Broadcom FMAC Linux
+ driver with nexmon's modifications to be built with dkms. Kernel
+ sources or headers are required to compile this module.
+
+Package: gaborgsomogyi-uconsole-archive-keyring
+Architecture: all
+Version: 2026.12.21
+Priority: optional
+Section: misc
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Filename: pool/main/gaborgsomogyi-uconsole-archive-keyring_2026.12.21_all.deb
+Size: 1640
+MD5sum: a4f0a8671c349d050f91f5c7ee63e68b
+SHA1: 27ec5d421deefd6bfa9cf2f7b667a01781f3e66c
+SHA256: 3e1ce06ac2db512f350e26fde7acc53f9564bb66cafd1d088e86ad49601bdd70
+SHA512: ccb22eacbc1a3a4ace6de5d5e5b7f56f7f101695436a86acacb56fa6790cbe6e39cfc5ece534ec2caf26e4502c31825ae522a08b4d28503ac65f9d4ba27ee860
+Description: OpenPGP key and apt source of the uConsole kernel repository
+ Installs the key that signs https://gaborgsomogyi-uconsole.github.io/apt and the apt
+ source entry for that repository, from which apt then installs and
+ upgrades the uConsole kernel.
+
+Package: gaborgsomogyi-uconsole-proposed
+Architecture: all
+Version: 2026.12.26
+Priority: optional
+Section: misc
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Depends: gaborgsomogyi-uconsole-archive-keyring
+Filename: pool/main/gaborgsomogyi-uconsole-proposed_2026.12.26_all.deb
+Size: 1188
+MD5sum: de5a35195170c9a877dc99c11439cd7c
+SHA1: e606b263a1a9e9c15d683fe977388bd9ed9cf12f
+SHA256: c823310431b109f2eaf22182150914d3dcdbb431412085e7fe5ad6a10e1a0194
+SHA512: 2296ee4d1010958cbd528b55bfbfadf558b5778bc48e0e26c84fd4d4814fa0527a0b0302e9035a1b219bafd8b56d233b5500eb4e02dd58adbb0682a70d366dd2
+Description: apt source of the uConsole repository's candidates
+ Installs the apt source entry of kali-proposed, the list of
+ https://gaborgsomogyi-uconsole.github.io/apt with the packages that are built
+ and not released yet. apt installs a package from that list only when it
+ is asked to: apt install -t kali-proposed <package>. Purging this
+ package removes the entry.
+
+Package: linux-headers-6.12.123-uconsole-rpi-v8
+Architecture: arm64
+Version: 6.12.123-3
+Priority: optional
+Section: kernel
+Source: linux-upstream
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Installed-Size: 51161
+Breaks: brcmfmac-nexmon-dkms (<< 6.12.5)
+Filename: pool/main/linux-headers-6.12.123-uconsole-rpi-v8_6.12.123-3_arm64.deb
+Size: 8617156
+MD5sum: 6d295b6cadb12a16d22a0b122f52181f
+SHA1: 0e03ef6ad923086dfcdfccce5001315ef527e849
+SHA256: 4293e2c04beb8470f96eced21178f306ba57fdef304beeb7f16b8b0a00077c36
+SHA512: 83b5b1917141d73a22fed68fb8837135b237befdcaa5f933bc72b451842f4db51b47c150ce5df6875a3993d3aba6e16fa34b13730822c83ffe90eac09bfda3e1
+Homepage: https://www.kernel.org/
+Description: Linux kernel headers for 6.12.123-uconsole-rpi-v8 on arm64
+ This package provides kernel header files for 6.12.123-uconsole-rpi-v8 on arm64
+ .
+ This is useful for people who need to build external modules
+
+Package: linux-headers-7.3.10-uconsole-rpi-v8
+Architecture: arm64
+Version: 7.3.10-3
+Priority: optional
+Section: kernel
+Source: linux-upstream
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Installed-Size: 58062
+Breaks: brcmfmac-nexmon-dkms (<< 6.12.5+uconsole1), uconsole-encrypt (<< 1.6)
+Filename: pool/main/linux-headers-7.3.10-uconsole-rpi-v8_7.3.10-3_arm64.deb
+Size: 9537644
+MD5sum: 21978014afb8df69a050ee9aa3e4cafe
+SHA1: 79a21a34ba037b5442b98161b575737da32ef3b5
+SHA256: feec1722f696fdb4693ec889cb9784450c907c159e399bf0fba4015356f78b52
+SHA512: 55084d51dcd10f6995d678375f77d568fc9100e73a76d999c4b3494015f8f2fce58b640b50f7a8881c251d30a5606038d9aad90cd1c03ec2bf39be661a056584
+Homepage: https://www.kernel.org/
+Description: Linux kernel headers for 7.3.10-uconsole-rpi-v8 on arm64
+ This package provides kernel header files for 7.3.10-uconsole-rpi-v8 on arm64
+ .
+ This is useful for people who need to build external modules
+
+Package: linux-headers-uconsole-rpi-v8
+Architecture: arm64
+Version: 7.3.10-3
+Priority: optional
+Section: kernel
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Depends: linux-headers-7.3.10-uconsole-rpi-v8 (= 7.3.10-3)
+Filename: pool/main/linux-headers-uconsole-rpi-v8_7.3.10-3_arm64.deb
+Size: 1556
+MD5sum: 626ece96bdeca79671f0f93cf4788328
+SHA1: 0784ae4dc4429304c8b877a9f91d4ba44472d455
+SHA256: 42c1318411f826adc54a468a52b451d771ac79cd7b44d2085b6280eff040b0c8
+SHA512: 748d1e96be0db20e22b2f5c85b7aae775b6ccd1a55b10a99b75f7d32adc9d0de0f2c896ad84f62de36bcf073a0292874935c85c811661be493e36f6cf98eec68
+Description: Header files for the uConsole CM4 kernel (meta package)
+ Depends on the header files of the newest uConsole CM4 kernel, so that
+ DKMS builds modules for each new kernel version.
+
+Package: linux-image-6.12.123-uconsole-rpi-v8
+Architecture: arm64
+Version: 6.12.123-3
+Priority: optional
+Section: kernel
+Source: linux-upstream
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Installed-Size: 42250
+Breaks: brcmfmac-nexmon-dkms (<< 6.12.5)
+Filename: pool/main/linux-image-6.12.123-uconsole-rpi-v8_6.12.123-3_arm64.deb
+Size: 32935508
+MD5sum: 9e96f3720b451ecd7885b74eb086f4a0
+SHA1: c8f8926a4ed76adf01665a924c55f57c827ab90d
+SHA256: 6c78d1ca1fd07f985162ef6ab91d725b9622642977413faaadec2dd70638bcc6
+SHA512: def07b17a4363f8e3ebf08a852b1a08fcbbed57c4d7ecaaf15c3a795df0266223cc07f5e73bb1a6cf6ba4dd037531d86490e1c8b3b93ee827ee18c284b445003
+Homepage: https://www.kernel.org/
+Description: Linux kernel, version 6.12.123-uconsole-rpi-v8
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.12.123-uconsole-rpi-v8.
+
+Package: linux-image-7.3.10-uconsole-rpi-v8
+Architecture: arm64
+Version: 7.3.10-3
+Priority: optional
+Section: kernel
+Source: linux-upstream
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Installed-Size: 44308
+Breaks: brcmfmac-nexmon-dkms (<< 6.12.5+uconsole1), uconsole-encrypt (<< 1.6)
+Filename: pool/main/linux-image-7.3.10-uconsole-rpi-v8_7.3.10-3_arm64.deb
+Size: 33805724
+MD5sum: ba998137509d36d9861341f2624d5863
+SHA1: 457b51610e4f8d511159d0c10342d53d887ef11f
+SHA256: e179d87f06290c4df5ff9d6504d7c972eb0cf9246e2eee86102153cfac9de9f6
+SHA512: b574d9dd7483d120a041c0b404757e07374550d09610c82119a7a1ab1f9ef3a9b031b8516d1c7082ac93bebb2c7c65c269b592fa3887e7902e88203543a5b725
+Homepage: https://www.kernel.org/
+Description: Linux kernel, version 7.3.10-uconsole-rpi-v8
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 7.3.10-uconsole-rpi-v8.
+
+Package: linux-image-uconsole-rpi-v8
+Architecture: arm64
+Version: 7.3.10-3
+Priority: optional
+Section: kernel
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Depends: linux-image-7.3.10-uconsole-rpi-v8 (= 7.3.10-3)
+Filename: pool/main/linux-image-uconsole-rpi-v8_7.3.10-3_arm64.deb
+Size: 1556
+MD5sum: 1bb86b9cdbb5c0a33ddafef263067773
+SHA1: 9bd54de936e1620fba5c9d8a96e1d5db242438e6
+SHA256: 09e19c5bcf323246836bd8405e82c76fdd2270e7fac4336b43a7f49ac47d69c7
+SHA512: 77e3aa763f05f79e8ecc581b2c54cb23bdf9a9722211342514c5476db1a9fe6ef8d95e6a930b29e14e58f357392873f6a77069323b5efbf46d1925cae49e3faf
+Description: Linux kernel for the ClockworkPi uConsole CM4 (meta package)
+ Depends on the newest uConsole CM4 kernel, so that apt installs a new
+ kernel version as an upgrade.
+
+Package: pinctrl
+Architecture: arm64
+Version: 20261215-1
+Priority: optional
+Section: utils
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Installed-Size: 146
+Depends: libc6 (>= 2.38)
+Filename: pool/main/pinctrl_20261215-1_arm64.deb
+Size: 29616
+MD5sum: 6dbd333c5f344e47cda791eb64e49a76
+SHA1: f6e50a3baa730d1ebf0e62ae1f4fe86550fdfa16
+SHA256: c31a933513c35016361f9ad6c9d21fae0fda4a35f6e2455222aef017f20a0d1e
+SHA512: 9d30f91d2cdc6c6bf44bf86426701a31ee9c3692cb7d9eded4238de75611e59cf423a9eb37ddb239b7a5aed0462eab0ba78cbfd73d3222fc521ede36153a0e1f
+Homepage: https://github.com/raspberrypi/utils
+Description: show and switch the GPIO lines of a Raspberry Pi
+ pinctrl, Raspberry Pi's tool from raspberrypi/utils, shows the state of
+ a Raspberry Pi's GPIO lines and sets their function, pull and level. It
+ reaches the GPIO registers through /dev/gpiomem, so it runs as root.
+ .
+ On the ClockworkPi uConsole it switches the speaker amplifier and the
+ power of the 4G extension.
+
+Package: uconsole-audio
+Architecture: all
+Version: 1.0
+Priority: optional
+Section: sound
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Installed-Size: 21
+Depends: pinctrl
+Filename: pool/main/uconsole-audio_1.0_all.deb
+Size: 3532
+MD5sum: 053764c066b8ef67108329044d9dbee3
+SHA1: 1199746289863e45e1868071cf2fe6326bd4900a
+SHA256: 20882ab295df477c18b37e3f80356bf0edd2efc571cd162034f5276f1ecccfe0
+SHA512: 32a8794ba19d5543122d375989a95534bf0c97ab845d864d94e1d6a6decd545557454396118ef3cb81e41013b4cc2de89e1df24731195c9dfd9ca34ace26e086
+Homepage: https://github.com/gaborgsomogyi-uconsole/kali
+Description: speaker and headphone switching for the ClockworkPi uConsole
+ A service that switches the uConsole's sound between its speaker and the
+ headphone jack: it reads the jack's GPIO line every second and switches
+ the speaker amplifier with pinctrl. When the service stops, as at
+ shutdown, it switches the amplifier off, which keeps the speaker from
+ popping.
+
+Package: uconsole-check
+Architecture: all
+Version: 1.12
+Priority: optional
+Section: admin
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Installed-Size: 165
+Depends: pinctrl, python3
+Recommends: bluez, gnupg, iw, mesa-utils, network-manager, usbutils
+Filename: pool/main/uconsole-check_1.12_all.deb
+Size: 41756
+MD5sum: e696e7dd2419aa3bde09b380d4e49161
+SHA1: c177caeef6fe1d9896f4a55fee3de5b8e0973f4f
+SHA256: 1852e647737e4b741702eaa16a582bcc098e769baf505185a915f59b1cf44da4
+SHA512: d107176e1c997e17337406a2f0dced4ea2629108b245bf8cbce21f4e124bddf6d02a8a711bf3e0bfffcc834930c9b5f981bfdd2210b6e631ba63310e51a975da
+Homepage: https://github.com/gaborgsomogyi-uconsole/kali
+Description: checks that a ClockworkPi uConsole CM4 works, in plain words
+ uconsole-check looks at the uConsole's kernel, boot partition, hardware
+ setup, screen, backlight, battery, keyboard, sound, GPIO lines, Wi-Fi,
+ Bluetooth, 4G extension, start, services, kernel messages, window manager
+ and packages, and says in plain words what does not work and how to fix
+ it. A full report goes to /var/log/uconsole-check.
+ .
+ It runs by itself after every apt run that installs or removes packages.
+ With --interactive it guides a person through the tests that need eyes,
+ ears and hands: the picture, the keys, the sound, the charger.
+
+Package: uconsole-defaults
+Architecture: all
+Version: 1.1
+Priority: optional
+Section: x11
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Installed-Size: 26
+Filename: pool/main/uconsole-defaults_1.1_all.deb
+Size: 3740
+MD5sum: e223b61d518e6c7f48f8c10afff832f0
+SHA1: 93b78b5733876726cd8bab8ba41d9ce6f99799d7
+SHA256: ccc63dfbd5310927cb0e6387873bdf9db7e552ab39be5b535fddebe1d6e41ea4
+SHA512: 247ba4410873c96b9480b59b45a3d122c1c9629c653d5972c06e1ff1687445451df79d1d17710e53b6d9cd4624a30b217b9e38e05e6c9a73150ac1442a1cd5b3
+Homepage: https://github.com/gaborgsomogyi-uconsole/kali
+Description: desktop and network defaults for the ClockworkPi uConsole
+ Default settings of the Xfce desktop on the uConsole; a user's own
+ settings still come first:
+  - the window manager draws with XPresent, as Mesa 26.3 does not offer
+    the GLX extension its default method needs on the uConsole;
+  - the screen saver does not start by itself, and the screen is neither
+    put to sleep, switched off, nor dimmed on battery after a time.
+ The settings are in /etc/uconsole/xdg, which an X session script puts
+ ahead of /etc/xdg, so the distribution's own defaults stay as they are.
+ .
+ A udev rule tells NetworkManager to leave USB Wi-Fi adapters alone, so
+ that they stay free for monitor mode and packet injection, while the
+ uConsole's own Wi-Fi keeps the network connection.
+
+Package: uconsole-encrypt
+Architecture: all
+Version: 1.6
+Priority: optional
+Section: admin
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Installed-Size: 72
+Depends: cryptsetup-bin, cryptsetup-initramfs, e2fsprogs, initramfs-tools, python3
+Filename: pool/main/uconsole-encrypt_1.6_all.deb
+Size: 17952
+MD5sum: 7bd6e4f509642a7c18f2b3e488b5201a
+SHA1: 14a1963bb7af6351722f4437c635d1af19b1b001
+SHA256: 3257030da09fd3063bb332dec429e0177a2e44dfd3bc3e904ed7bf93834d699f
+SHA512: d76b73be692bfb97eb36dff71e4d9df38f510acf3594204e90d8d3e2b965789f9ac5d980ef30cc0c79cf1eafc586ca9cef85c415dcdb6ef8b275ed2c5224fa54
+Homepage: https://github.com/gaborgsomogyi-uconsole/kali
+Description: encrypts the ClockworkPi uConsole's system in place
+ "uconsole-encrypt --start" sets up the encryption of the uConsole's root
+ filesystem for the next start. At that start, before the system is
+ mounted, the initramfs asks for a new passphrase twice on the uConsole's
+ own screen, shrinks the filesystem by 32 MiB to make room for the LUKS2
+ header, and encrypts the partition in place with cryptsetup, using the
+ Adiantum cipher, which the uConsole's CM4, without AES instructions,
+ runs faster than AES. An encryption that a power cut stops continues at
+ the next start. From then on the passphrase is asked at every start.
+ .
+ The boot partition, with the kernel and the firmware, stays unencrypted:
+ the Raspberry Pi firmware cannot read an encrypted one.
+

@@ -1,0 +1,63 @@
+Package: uconsole-check
+Architecture: all
+Version: 1.14
+Priority: optional
+Section: admin
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Installed-Size: 165
+Depends: pinctrl, python3
+Recommends: bluez, gnupg, iw, mesa-utils, network-manager, usbutils
+Filename: pool/proposed/uconsole-check_1.14_all.deb
+Size: 42076
+MD5sum: 0ec72065110c279bdb376cb4b9be5f54
+SHA1: 9d6d7f1c14c47c497f048d255f1fd4469b15cd30
+SHA256: db31806ff377cba6e8a0374152a608a681b82dcd9e7fd4d227e7b31aa6160859
+SHA512: f6d0e1d93ba4c276971b99880e3e0dc6f58c752691ba8bba86e4df96fcadc5f037c809afae1878e4ce5a16c740388b3e81a7b73f7b65a477b128146d4ebd6901
+Homepage: https://github.com/gaborgsomogyi-uconsole/kali
+Description: checks that a ClockworkPi uConsole CM4 works, in plain words
+ uconsole-check looks at the uConsole's kernel, boot partition, hardware
+ setup, screen, backlight, battery, keyboard, sound, GPIO lines, Wi-Fi,
+ Bluetooth, 4G extension, start, services, kernel messages, window manager
+ and packages, and says in plain words what does not work and how to fix
+ it. A full report goes to /var/log/uconsole-check.
+ .
+ It runs by itself after every apt run that installs or removes packages.
+ With --interactive it guides a person through the tests that need eyes,
+ ears and hands: the picture, the keys, the sound, the charger.
+
+Package: uconsole-encrypt
+Architecture: all
+Version: 1.9
+Priority: optional
+Section: admin
+Maintainer: Gabor Somogyi <18561820+gaborgsomogyi@users.noreply.github.com>
+Installed-Size: 118
+Depends: cryptsetup-bin, cryptsetup-initramfs, e2fsprogs, initramfs-tools, python3
+Recommends: fido2-tools, systemd-cryptsetup
+Breaks: uconsole-check (<< 1.14)
+Filename: pool/proposed/uconsole-encrypt_1.9_all.deb
+Size: 29760
+MD5sum: 2a6fd20b6170c770d752b42f54b4bf64
+SHA1: 4ac7e5640601f44232d810d276e6de2714c42aaa
+SHA256: 6f56f7cc3e46b29da2b54835eb39098eb0531fd28b5429d215dfd6856c0ddec6
+SHA512: a3df1a3bf519a7ab5c011bfb59bca4e431cff5742fb045b7729d5c6aabf425294e94128b7feef0f389d25cbd70e3aa3f5002f76955740589e0b07746aab5942e
+Homepage: https://github.com/gaborgsomogyi-uconsole/kali
+Description: encrypts the ClockworkPi uConsole's system in place
+ "uconsole-encrypt --start" sets up the encryption of the uConsole's root
+ filesystem for the next start. At that start, before the system is
+ mounted, the initramfs asks for a new passphrase twice on the uConsole's
+ own screen, shrinks the filesystem by 32 MiB to make room for the LUKS2
+ header, and encrypts the partition in place with cryptsetup, using the
+ Adiantum cipher, which the uConsole's CM4, without AES instructions,
+ runs faster than AES. An encryption that a power cut stops continues at
+ the next start. From then on the passphrase is asked at every start.
+ .
+ "uconsole-encrypt --add-key NAME" adds a FIDO2 security key to the
+ encrypted system. A start with the key plugged in then asks for the
+ key's PIN and a touch of the key; a start without it asks for the
+ passphrase. "--list-keys" lists the keys, and "--remove-key" removes one
+ of them or all.
+ .
+ The boot partition, with the kernel and the firmware, stays unencrypted:
+ the Raspberry Pi firmware cannot read an encrypted one.
+

@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: arm64
+Codename: kali
+Components: main
+Date: Sat, 26 Dec 2026 13:48:36 +0000
+Description: Kernel and support packages for the ClockworkPi uConsole CM4 on Kali Linux
+Label: uConsole
+Origin: gaborgsomogyi-uconsole
+Suite: kali
+MD5Sum:
+ f6d08f59d066777f0e91b50a22e4e7a9            14212 main/binary-arm64/Packages
+ ef17189388c2af04a1addea63f16c0e0             5364 main/binary-arm64/Packages.gz
+ ee534f5eeb46a780cf9b1b584e6dcd1e             5104 main/binary-arm64/Packages.xz
+SHA1:
+ bf3c2d002c9b69f7cee3fceb6e96aa6fd34677ac            14212 main/binary-arm64/Packages
+ 3600a15f9480ac762220f42837c11d0a31625af0             5364 main/binary-arm64/Packages.gz
+ 5d368c507dee81683d8dc67e409828eed88beecb             5104 main/binary-arm64/Packages.xz
+SHA256:
+ 24ef947c2b3c9b45e965ff789dc22f47be5e7cfbb5c847a42bd947a5a77c2e57            14212 main/binary-arm64/Packages
+ a12f490d18f03f0950fa28deaa52c5d15945e71f0d9f30521603722236e6fe06             5364 main/binary-arm64/Packages.gz
+ 7a23a012360593f6460eb07b8eb7ecb121dc10e85d9674b1380f30332a92c634             5104 main/binary-arm64/Packages.xz
+SHA512:
+ 80a837b840dc7394680f19ea0d210dc314eee3aebd5cc9b3d7bb6c7a3a5e9a03f329a363623cc3c0d3e5b648d80f9471db9f5873643070142d41c8185209ba31            14212 main/binary-arm64/Packages
+ 555680ead0827f0b892502f637a74c3df83878303e31ce32bd96f651db7af6b012e26dcb1ea1e62b39282f17d969c7b91c7f35df4b44a1b9d3cef40e0bae9f9d             5364 main/binary-arm64/Packages.gz
+ aacf4ca643c3bc05ba58472648386021eebb2cd598e2d9df50231703dc9b00bd820b7aac12b6b61a04164851fbbe4c05ba91d7941dd2d357285f9fb2ca6c016b             5104 main/binary-arm64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQH2q1TUBGv4pz1Jp//iZmqTD7IKAUCay/FtAAKCRD/iZmqTD7I
+KF2AAQC7HBhOXxJ5XzrPZFSMifYWca7rZiY+6MCGh8HoykG0XAD9E4E10d+5/ELr
+tMA+ikmKH5Ay/yiwqOzyPLOad1qCKwk=
+=9lRM
+-----END PGP SIGNATURE-----
