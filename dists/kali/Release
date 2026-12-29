@@ -1,0 +1,24 @@
+Architectures: arm64
+Codename: kali
+Components: main
+Date: Tue, 29 Dec 2026 08:39:45 +0000
+Description: Kernel and support packages for the ClockworkPi uConsole CM4 on Kali Linux
+Label: uConsole
+Origin: gaborgsomogyi-uconsole
+Suite: kali
+MD5Sum:
+ c258911ae531bf36a4557b568e9d9a84            16272 main/binary-arm64/Packages
+ 1a444acd0a7d673a6814f10aac2ed646             6050 main/binary-arm64/Packages.gz
+ 329e666da80516cb79dfe55337696b38             5744 main/binary-arm64/Packages.xz
+SHA1:
+ f0d4ff92d09d2e235a430ec1114622964b3dc8e8            16272 main/binary-arm64/Packages
+ 12e48129a3ecb19f6bfc9530a7101075952e47bc             6050 main/binary-arm64/Packages.gz
+ 662e3c5d842426803dc99aa1778c130dd04d1801             5744 main/binary-arm64/Packages.xz
+SHA256:
+ ce9eb8f1d3141a55885f941a52ce548a6497a78967bf40c356e0b34fe92c0137            16272 main/binary-arm64/Packages
+ 25e6e8456cd83b7cf7471d4fa5d6879420a7ea8b7334142b5e808e7f468cbd1e             6050 main/binary-arm64/Packages.gz
+ d544e0087306d278ec9f0d88c60b939d3a3a9944e5f997d0850c03f058805d8a             5744 main/binary-arm64/Packages.xz
+SHA512:
+ 7810da3ef5bd260dccdd1268721821dbe453f6d346933572042dcd313f6357158560c4c9eacb3e56c3ca7c48d8ba16f4f366d07bc8a5104b044e22896eeae2ac            16272 main/binary-arm64/Packages
+ 3a1575bb9529b93d66a1283c34b5a3aa394854817e3c36eef20bfa9526e1628dbaf825b81316a595e518e17218e6937f4b8075c9778240d55cb1abbf8c14096a             6050 main/binary-arm64/Packages.gz
+ c98b398cef446ce1bc1f9f2b01edf698da72faaa1845696bd1d867d601e1f72545523079a6d674bdf589417e6397b9a05308a8ab44651612700ecfd112eac4ff             5744 main/binary-arm64/Packages.xz
